@@ -1,0 +1,17 @@
+{
+  "name": "my-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^16.14.0", 
+    "react-dom": "^16.14.0", 
+    "next": "15.1.7",
+    "better-react-spinkit": "^2.0.4"
+  }
+}
