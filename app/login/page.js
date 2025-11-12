@@ -1,7 +1,7 @@
 "use client";
 import { Button } from "@mui/material";
 import Head from "next/head";
-import styled from "styled-components";
+import styled, { keyframes } from "styled-components";
 import { auth, provider } from "../firebase";
 import { signInWithPopup } from 'firebase/auth';
 
@@ -13,39 +13,66 @@ function Login() {
   return (
     <Container>
       <Head>
-        <title>Login</title>
+        <title>Talksy Clone Login</title>
       </Head>
-      <LoginContainer>
-        <Logo src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_j6zKHu8BEYzvw9sK3O5kVj2jE5xA0NNdYw&s" />
-        <Button onClick={signIn} variant="outlined">
+      <LoginCard>
+        <Logo src="/images/logos/logo-M.png" alt="Talksy Logo" />
+
+        <Title>Welcome to Talksy </Title>
+        <Subtitle>Sign in to continue chatting</Subtitle>
+        <Button variant="contained" onClick={signIn} sx={{ mt: 3, bgcolor: '#0b93f6', color: 'white', ':hover': { bgcolor: '#0a7cd4' } }}>
           Sign in with Google
         </Button>
-      </LoginContainer>
+      </LoginCard>
     </Container>
   );
 }
 
 export default Login;
 
-const Container = styled.div`
-  display: grid;
-  place-items: center;
-  height: 100vh;
-  background-color: whitesmoke;
+// Animations
+const pulse = keyframes`
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
 `;
 
-const LoginContainer = styled.div`
+// Styled Components
+const Container = styled.div`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+`;
+
+const LoginCard = styled.div`
   display: flex;
   flex-direction: column;
-  padding: 100px;
   align-items: center;
-  background-color: white;
-  border-radius: 5px;
-  box-shadow: 0px 4px 14px -3px rgba(0, 0, 0, 0.7);
+  padding: 80px 60px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 15px 40px rgba(0,0,0,0.2);
+  text-align: center;
+  animation: ${pulse} 2s infinite;
 `;
 
 const Logo = styled.img`
-  width: 200px;
-  height: 200px;
-  margin-bottom: 50px;
+  width: 150px;
+  height: 150px;
+  margin-bottom: 30px;
+`;
+
+const Title = styled.h1`
+  font-size: 28px;
+  font-weight: 700;
+  color: #0b93f6;
+  margin-bottom: 10px;
+`;
+
+const Subtitle = styled.p`
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
 `;

@@ -9,9 +9,19 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "react": "^16.14.0", 
-    "react-dom": "^16.14.0", 
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^7.3.5",
+    "@mui/material": "^7.3.5",
+    "email-validator": "^2.0.4",
+    "firebase": "^12.5.0",
+    "moment": "^2.30.1",
     "next": "15.1.7",
-    "better-react-spinkit": "^2.0.4"
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-firebase-hooks": "^5.1.1",
+    "react-loader-spinner": "^8.0.0",
+    "react-spinners": "^0.17.0",
+    "timeago-react": "^3.0.7"
   }
 }

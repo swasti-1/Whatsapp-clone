@@ -46,7 +46,7 @@ const MessageElement = styled.p`
 
 const Sender = styled(MessageElement)`
     margin-left: auto;
-    background-color: #dcf8c6;
+    background-color: #6f88eeff;
 `;
 
 const Receiver = styled(MessageElement)`
